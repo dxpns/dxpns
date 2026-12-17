@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile! I'm a developer who loves making games and mods, especially for Terraria.
 
-I'm currently working on **Luxcinder**, a tModLoader mod that adds custom shaders and visual effects to Terraria. Don't ask me why I like fxc compilation so much, it's none of your business! (>_<)
+I'm currently working on **Luxcinder**, a tModLoader mod that adds custom shaders and visual effects to Terraria. Don't ask me why I like fxc compilation so much (>_<)
 
 
 ## Tech Stack
